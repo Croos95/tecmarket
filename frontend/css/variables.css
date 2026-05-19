@@ -1,0 +1,68 @@
+:root {
+  /* Core (from Tailwind extend colors in HTML) */
+  --color-primary: #001631;
+  --color-primary-container: #002b54;
+  --color-primary-fixed: #d4e3ff;
+  --color-primary-fixed-dim: #a8c8fa;
+  --color-on-primary: #ffffff;
+  --color-on-primary-container: #7493c2;
+  --color-on-primary-fixed: #001c3a;
+  --color-on-primary-fixed-variant: #264872;
+
+  --color-secondary: #8f4e00;
+  --color-secondary-container: #fd9424;
+  --color-secondary-fixed: #ffdcc2;
+  --color-secondary-fixed-dim: #ffb77a;
+  --color-on-secondary: #ffffff;
+  --color-on-secondary-fixed: #2e1500;
+  --color-on-secondary-fixed-variant: #6d3a00;
+  --color-on-secondary-container: #653500;
+
+  --color-tertiary: #001825;
+  --color-tertiary-container: #002e41;
+  --color-tertiary-fixed: #c4e7ff;
+  --color-tertiary-fixed-dim: #7cd0ff;
+  --color-on-tertiary: #ffffff;
+  --color-on-tertiary-container: #3e9bc8;
+  --color-on-tertiary-fixed: #001e2c;
+  --color-on-tertiary-fixed-variant: #004c69;
+
+  --color-surface: #f8f9fa;
+  --color-surface-bright: #f8f9fa;
+  --color-surface-variant: #e1e3e4;
+  --color-surface-container: #edeeef;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f3f4f5;
+  --color-surface-container-high: #e7e8e9;
+  --color-surface-container-highest: #e1e3e4;
+  --color-surface-dim: #d9dadb;
+
+  --color-background: #f8f9fa;
+  --color-surface-tint: #40608b;
+
+  --color-on-surface: #191c1d;
+  --color-on-surface-variant: #43474f;
+  --color-on-background: #191c1d;
+  --color-inverse-surface: #2e3132;
+  --color-inverse-on-surface: #f0f1f2;
+
+  --color-outline: #73777f;
+  --color-outline-variant: #c3c6d0;
+
+  --color-error: #ba1a1a;
+  --color-error-container: #ffdad6;
+  --color-on-error: #ffffff;
+  --color-on-error-container: #93000a;
+
+  --color-inverse-primary: #a8c8fa;
+
+  /* Semantic / utilities (kept or added) */
+  --color-text: var(--color-on-background);
+  --color-success: #22c55e;
+  --color-warning: #f59e0b;
+  --color-danger: #ef4444;
+
+  /* Shadows and accents */
+  --color-shadow-weak: rgba(0,0,0,0.05);
+  --color-shadow-strong: rgba(0,0,0,0.12);
+}

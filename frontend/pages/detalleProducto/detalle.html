@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Detalle del producto - TecMarket</title>
+    <link rel="stylesheet" href="../../css/variables.css" />
+    <link rel="stylesheet" href="../layout/components/header.css" />
+    <link rel="stylesheet" href="detalle.css" />
+  </head>
+  <body>
+    <div id="header-container"></div>
+
+    <main class="detail-page">
+      <a class="back-link" href="../layout/layout.html">Volver a productos</a>
+
+      <section id="status-message" class="status-message">Cargando producto...</section>
+
+      <section id="product-detail" class="detail-layout" hidden>
+        <div class="gallery-panel">
+          <div id="main-photo" class="main-photo">
+            <span>Producto</span>
+          </div>
+          <div id="photo-thumbnails" class="photo-thumbnails" aria-label="Fotos del producto"></div>
+        </div>
+
+        <article class="info-panel">
+          <div class="product-heading">
+            <span id="product-category" class="category-pill">Categoria</span>
+            <h1 id="product-name">Producto</h1>
+            <p id="product-price">$0.00</p>
+          </div>
+
+          <dl class="detail-list">
+            <div>
+              <dt>Estado</dt>
+              <dd id="product-condition">Nuevo</dd>
+            </div>
+            <div>
+              <dt>Entrega</dt>
+              <dd id="product-location">Campus</dd>
+            </div>
+            <div>
+              <dt>Vendedor</dt>
+              <dd id="product-seller">Estudiante</dd>
+            </div>
+          </dl>
+
+          <section class="description-panel" aria-labelledby="description-title">
+            <h2 id="description-title">Descripcion</h2>
+            <p id="product-description">Sin descripcion disponible.</p>
+          </section>
+
+          <button id="interest-button" class="interest-button" type="button">Me interesa</button>
+          <button id="edit-product-button" class="edit-product-link" type="button" hidden>Editar producto</button>
+          <button id="delete-product-button" class="delete-product-button" type="button" hidden>Eliminar publicacion</button>
+          <p id="interest-message" class="interest-message" role="status"></p>
+        </article>
+      </section>
+    </main>
+
+    <script type="module" src="../layout/components/header.js?v=9"></script>
+    <script type="module" src="detalle.js?v=10"></script>
+  </body>
+</html>

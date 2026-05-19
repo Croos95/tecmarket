@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Publicar producto - TecMarket</title>
+    <link rel="stylesheet" href="../../css/variables.css" />
+    <link rel="stylesheet" href="../layout/components/header.css" />
+    <link rel="stylesheet" href="publicar.css" />
+  </head>
+  <body>
+    <div id="header-container"></div>
+
+    <main class="publish-page">
+      <header class="page-heading">
+        <p class="eyebrow">Nuevo anuncio</p>
+        <h1>Vender articulo</h1>
+        <p>Completa los detalles para publicar tu producto en el campus.</p>
+      </header>
+
+      <div class="publish-layout">
+        <form id="publish-form" class="publish-form" novalidate>
+          <section class="form-card" aria-labelledby="photos-title">
+            <h2 id="photos-title">
+              <span class="step-number is-active">1</span>
+              Fotos del producto
+            </h2>
+
+            <div class="photo-grid">
+              <label class="photo-uploader">
+                <input id="product-images" type="file" accept="image/png,image/jpeg" multiple />
+                <span class="photo-icon">+</span>
+                <span>Anadir fotos</span>
+              </label>
+
+              <div id="photo-preview-list" class="photo-preview-list" aria-live="polite">
+                <div class="photo-placeholder" aria-hidden="true">+</div>
+                <div class="photo-placeholder" aria-hidden="true">+</div>
+                <div class="photo-placeholder is-optional" aria-hidden="true">+</div>
+              </div>
+            </div>
+
+            <p class="form-hint">Puedes subir hasta 4 fotos claras. Formatos: JPG, PNG.</p>
+          </section>
+
+          <section class="form-card" aria-labelledby="basic-title">
+            <h2 id="basic-title">
+              <span class="step-number">2</span>
+              Informacion basica
+            </h2>
+
+            <div class="field-stack">
+              <label class="field">
+                <span>Titulo del anuncio</span>
+                <input
+                  id="product-title"
+                  name="nombre"
+                  type="text"
+                  maxlength="80"
+                  placeholder="Ej. MacBook Pro 2020 en buen estado"
+                  required
+                />
+              </label>
+
+              <div class="field-grid">
+                <label class="field">
+                  <span>Categoria</span>
+                  <select id="product-category" name="categoria" required>
+                    <option value="">Selecciona una categoria</option>
+                  </select>
+                </label>
+
+                <label class="field">
+                  <span>Precio</span>
+                  <input id="product-price" name="precio" type="number" min="0" step="0.01" placeholder="0.00" required />
+                </label>
+              </div>
+            </div>
+          </section>
+
+          <section class="form-card" aria-labelledby="details-title">
+            <h2 id="details-title">
+              <span class="step-number">3</span>
+              Descripcion y estado
+            </h2>
+
+            <div class="field-stack">
+              <fieldset class="condition-group">
+                <legend>Estado del articulo</legend>
+
+                <label>
+                  <input type="radio" name="estado" value="Nuevo" checked />
+                  <span>Nuevo</span>
+                </label>
+                <label>
+                  <input type="radio" name="estado" value="Como nuevo" />
+                  <span>Como nuevo</span>
+                </label>
+                <label>
+                  <input type="radio" name="estado" value="Usado - Buen estado" />
+                  <span>Usado - Buen estado</span>
+                </label>
+              </fieldset>
+
+              <label class="field">
+                <span>Descripcion detallada</span>
+                <textarea
+                  id="product-description"
+                  name="descripcion"
+                  rows="5"
+                  maxlength="500"
+                  placeholder="Describe caracteristicas, accesorios incluidos y cualquier detalle importante..."
+                ></textarea>
+              </label>
+            </div>
+          </section>
+
+          <section class="form-card" aria-labelledby="location-title">
+            <h2 id="location-title">
+              <span class="step-number">4</span>
+              Ubicacion de entrega
+            </h2>
+
+            <label class="field">
+              <span>Punto de encuentro en el campus</span>
+              <select id="product-location" name="ubicacion" required>
+                <option value="">Selecciona un edificio o area</option>
+                <option value="Edificio UD">Edificio UD</option>
+                <option value="Cafeteria Principal">Cafeteria Principal</option>
+                <option value="Edificio UVP">Edificio UVP</option>  
+                <option value="Baston">El bastón</option>
+                <option value="Biblioteca">Biblioteca</option>
+              </select>
+            </label>
+          </section>
+
+          <button class="publish-action mobile-action" type="submit">Publicar ahora</button>
+        </form>
+
+        <aside class="preview-panel" aria-labelledby="preview-title">
+          <div class="preview-card">
+            <h2 id="preview-title">Vista previa</h2>
+
+            <article class="preview-product">
+              <div id="preview-image" class="preview-image">
+                <span>Imagen</span>
+                <strong id="preview-badge">Nuevo</strong>
+              </div>
+
+              <div class="preview-body">
+                <h3 id="preview-name">Titulo del articulo...</h3>
+                <p id="preview-price">$0.00</p>
+                <span class="verified-label">Estudiante verificado</span>
+                <span id="preview-location" class="location-label">Ubicacion...</span>
+              </div>
+            </article>
+
+            <button class="publish-action desktop-action" form="publish-form" type="submit">Publicar ahora</button>
+            <p id="form-message" class="form-message" role="status"></p>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <script type="module" src="../layout/components/header.js?v=9"></script>
+    <script type="module" src="publicar.js?v=10"></script>
+  </body>
+</html>

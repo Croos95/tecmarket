@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Registro | CampusMarket</title>
+
+  <link rel="stylesheet" href="register.css" />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Source+Serif+4:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+    rel="stylesheet"
+  />
+</head>
+<body>
+  <main class="register-page">
+    <section class="register-container">
+      <aside class="register-brand">
+        <div>
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Instituto_Tecnologico_de_Tepic_logo.svg/1200px-Instituto_Tecnologico_de_Tepic_logo.svg.png"
+            alt="CampusMarket"
+            class="brand-logo"
+          />
+
+          <span class="brand-kicker">Comunidad verificada</span>
+          <h2>Publica, encuentra y acuerda dentro del campus.</h2>
+
+          <p>
+            Crea tu cuenta para vender productos utiles para estudiantes y buscar
+            articulos por categoria de forma rapida.
+          </p>
+        </div>
+
+        <div class="brand-features">
+          <div class="feature">
+            <span class="material-symbols-outlined">verified_user</span>
+            <p>Validacion de correo institucional</p>
+          </div>
+
+          <div class="feature">
+            <span class="material-symbols-outlined">category</span>
+            <p>Laptops, celulares, libros, ropa y accesorios</p>
+          </div>
+        </div>
+      </aside>
+
+      <section class="register-form-area">
+        <div class="register-card">
+          <div class="mobile-logo">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Instituto_Tecnologico_de_Tepic_logo.svg/1200px-Instituto_Tecnologico_de_Tepic_logo.svg.png"
+              alt="CampusMarket"
+            />
+          </div>
+
+          <header class="register-header">
+            <span class="header-kicker">Registro institucional</span>
+            <h1>Crea tu cuenta</h1>
+            <p>Usa tus datos del campus para entrar al marketplace universitario.</p>
+          </header>
+
+          <div class="security-alert">
+            <span class="material-symbols-outlined">info</span>
+            <p>
+              Solo se permiten correos con dominio
+              <strong>@ittepic.edu.mx</strong>.
+            </p>
+          </div>
+
+          <form class="register-form" novalidate>
+            <div class="form-message" role="status" aria-live="polite"></div>
+
+            <div class="form-group">
+              <label for="name">Nombre completo</label>
+
+              <div class="input-box">
+                <span class="material-symbols-outlined">person</span>
+                <input
+                  type="text"
+                  id="name"
+                  autocomplete="name"
+                  placeholder="Ej. Juan Perez"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Correo institucional</label>
+
+              <div class="input-box">
+                <span class="material-symbols-outlined">school</span>
+                <input
+                  type="email"
+                  id="email"
+                  autocomplete="email"
+                  placeholder="usuario@tepic.tecnm.mx"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <div class="label-row">
+                <label for="control-number">Numero de control</label>
+                <small>Opcional</small>
+              </div>
+
+              <div class="input-box">
+                <span class="material-symbols-outlined">id_card</span>
+                <input
+                  type="text"
+                  id="control-number"
+                  inputmode="numeric"
+                  placeholder="Ej. 19400000"
+                />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="password">Contrasena</label>
+
+              <div class="input-box">
+                <span class="material-symbols-outlined">lock</span>
+                <input
+                  type="password"
+                  id="password"
+                  autocomplete="new-password"
+                  minlength="6"
+                  placeholder="Minimo 6 caracteres"
+                  required
+                />
+
+                <button type="button" class="eye-btn" aria-label="Mostrar contrasena">
+                  <span class="material-symbols-outlined">visibility</span>
+                </button>
+              </div>
+
+              <small class="field-hint">Usa al menos 6 caracteres.</small>
+            </div>
+
+            <label class="terms">
+              <input type="checkbox" required />
+
+              <span>
+                Acepto los
+                <a href="#">Terminos y Condiciones</a>
+                de uso del marketplace.
+              </span>
+            </label>
+
+            <button type="submit" class="register-btn">
+              <span class="btn-label">Crear cuenta</span>
+              <span class="material-symbols-outlined">arrow_forward</span>
+            </button>
+          </form>
+
+          <footer class="login-link">
+            <p>
+              Ya tienes cuenta?
+              <a href="../login/login.html">Inicia sesion</a>
+            </p>
+          </footer>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    <p>&copy; 2024 CampusMarket. Solo para dominios institucionales autorizados.</p>
+  </footer>
+
+  <script type="module" src="register.js"></script>
+</body>
+</html>

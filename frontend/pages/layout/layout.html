@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TecMarket - Marketplace Universitario</title>
+    <link rel="stylesheet" href="../../css/variables.css" />
+    <link rel="stylesheet" href="layout.css" />
+    <link rel="stylesheet" href="components/header.css" />
+  </head>
+  <body>
+    <div id="header-container"></div>
+
+    <main class="main-content">
+      <section class="hero-section" aria-labelledby="hero-title">
+        <div class="hero-panel">
+          <div class="hero-copy">
+            <p class="eyebrow">Marketplace universitario</p>
+            <h1 id="hero-title">Compra y vende dentro de tu campus</h1>
+            <p>
+              Encuentra laptops, libros, celulares y accesorios publicados por otros estudiantes.
+            </p>
+            <a class="hero-action" href="../publicarProducto/publicar.html">Publicar producto</a>
+          </div>
+        </div>
+
+        <aside class="trust-panel" aria-label="Beneficio de la comunidad">
+          <div class="trust-visual">
+            <img src="../../assets/img/TecTepic.png" alt="Logo Instituto Tecnológico de Tepic" class="trust-logo" />
+          </div>
+          <div>
+            <h2>Solo comunidad</h2>
+            <p>Productos publicados para estudiantes, con categorias claras y busqueda rapida.</p>
+          </div>
+        </aside>
+      </section>
+
+      <section class="store-layout" aria-label="Productos publicados">
+        <aside class="filters-panel" aria-labelledby="filters-title">
+          <div class="filters-card">
+            <div class="filters-header">
+              <h2 id="filters-title">Filtros</h2>
+              <button id="clear-filters" class="text-button" type="button">Limpiar</button>
+            </div>
+
+            <div class="filter-group">
+              <h3>Categorias</h3>
+              <div id="category-filters" class="category-filter-list"></div>
+            </div>
+
+            <div class="filter-group">
+              <h3>Precio</h3>
+              <div class="price-fields">
+                <label>
+                  <span>Minimo</span>
+                  <input id="min-price" type="number" min="0" inputmode="decimal" placeholder="$0" />
+                </label>
+                <label>
+                  <span>Maximo</span>
+                  <input id="max-price" type="number" min="0" inputmode="decimal" placeholder="$5000" />
+                </label>
+              </div>
+            </div>
+          </div>
+        </aside>
+
+        <section class="products-section" aria-labelledby="products-title">
+          <div class="market-toolbar">
+            <div>
+              <p class="eyebrow">Explorar</p>
+              <h2 id="products-title">Productos publicados</h2>
+            </div>
+
+            <div class="toolbar-controls">
+              <span id="products-count">0 productos</span>
+              <label class="sort-control">
+                <span>Ordenar</span>
+                <select id="sort-products">
+                  <option value="recent">Mas recientes</option>
+                  <option value="price-asc">Precio menor</option>
+                  <option value="price-desc">Precio mayor</option>
+                </select>
+              </label>
+            </div>
+          </div>
+
+          <section id="status-message" class="status-message">Cargando productos...</section>
+          <section id="products-grid" class="products-grid" aria-live="polite"></section>
+        </section>
+      </section>
+    </main>
+
+    <script type="module" src="components/header.js?v=9"></script>
+    <script type="module" src="layout.js?v=9"></script>
+  </body>
+</html>

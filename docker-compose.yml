@@ -1,0 +1,25 @@
+services:
+  app:
+    build: .
+    container_name: ruiz-campos-app
+    ports:
+      - "3000:3000"
+      - "3001:3001"
+      - "3002:3002"
+      - "3003:3003"
+    env_file:
+      - .env
+    environment:
+      PORT: 3000
+      PRODUCT_SERVICE_PORT: 3002
+      USER_SERVICE_PORT: 3003
+      PRODUCT_SERVICE_URL: http://localhost:3002
+      USER_SERVICE_URL: http://localhost:3003
+      JWT_SECRET: tecmarket-dev-secret
+      JWT_EXPIRES_IN_SECONDS: 86400
+      GRAPHQL_PATH: /graphql
+      LOG_LEVEL: info
+      INSTITUTIONAL_DOMAIN: "@ittepic.edu.mx"
+    volumes:
+      - .:/app
+      - /app/node_modules
